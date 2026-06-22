@@ -8,7 +8,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "ExpenseD")
+@Table(name = "expenses")
 public class Expense {
 	
 	@Id
@@ -29,17 +29,28 @@ public class Expense {
 	@Column(name = "exp_date")
 	int exp_date ;
 	
-	@Column(name = "discri")
+	@Column(name = "description")
 	String discri;
 
-	public Expense(int id, String title, Double amount, String category, int exp_date, String discri) {
+	public Expense() {
 		super();
-		this.id = id;
+	}
+
+	public Expense(String title, Double amount, String category, int exp_date, String discri) {
+		super();
 		this.title = title;
 		this.amount = amount;
 		this.category = category;
 		this.exp_date = exp_date;
 		this.discri = discri;
+	}
+
+	public int getId() {
+		return id;
+	}
+
+	public void setId(int id) {
+		this.id = id;
 	}
 
 	public String getTitle() {

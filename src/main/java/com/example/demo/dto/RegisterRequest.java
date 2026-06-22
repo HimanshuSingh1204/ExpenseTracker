@@ -4,7 +4,7 @@ public class RegisterRequest {
 	
 	String username;
 	String password;
-	String Fullname;
+	String fullname;
 	String email;
 	public RegisterRequest() {
 		super();
@@ -23,10 +23,10 @@ public class RegisterRequest {
 		this.password = password;
 	}
 	public String getFullname() {
-		return Fullname;
+		return fullname;
 	}
 	public void setFullname(String fullname) {
-		Fullname = fullname;
+		this.fullname = fullname;
 	}
 	public String getEmail() {
 		return email;

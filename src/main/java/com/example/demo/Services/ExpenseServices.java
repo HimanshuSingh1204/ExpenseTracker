@@ -1,4 +1,4 @@
-package com.example.demo.Srvices;
+package com.example.demo.Services;
 
 import com.example.demo.Entity.Expense;
 import com.example.demo.Repository.ExpenseRepository;

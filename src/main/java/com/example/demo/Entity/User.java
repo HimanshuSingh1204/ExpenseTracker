@@ -8,7 +8,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "Expense")
+@Table(name = "users")
 public class User {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -27,7 +27,9 @@ public class User {
 
 	public User() {
 		super();
-		this.id = id;
+	}
+
+	public User(String username, String email, String fullname, String password) {
 		this.username = username;
 		this.email = email;
 		this.fullname = fullname;

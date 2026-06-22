@@ -1,7 +1,7 @@
 package com.example.demo.Controller;
 
 import com.example.demo.Entity.Expense;
-import com.example.demo.Srvices.ExpenseServices;
+import com.example.demo.Services.ExpenseServices;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
